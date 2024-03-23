@@ -16,7 +16,7 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 * FRANCISCO JHONNATAS RIBEIRO SANTOS - [JhonnatasRibeiroDev](https://github.com/JhonnatasRibeiroDev)
 
 ## EQUIPE 2 - (https://github.com/ES2-UFPI/2024-1)
-#### Nome da equipe: MyGameBox
+#### Nome da equipe: MyGameHub
 #### Líder: KAUÃ SAMPAIO DE FARIAS - [kauasampa](https://github.com/kauasampa)
 #### Membros:
 * KAUÃ SAMPAIO DE FARIAS - [kauasampa](https://github.com/kauasampa)
