@@ -15,14 +15,14 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 * ENZO LEAL DE ARAGAO                - [enzolda](https://github.com/enzolda)
 * FRANCISCO JHONNATAS RIBEIRO SANTOS - [JhonnatasRibeiroDev](https://github.com/JhonnatasRibeiroDev)
 
-## EQUIPE 2 - (https://github.com/ES2-UFPI/XXXXXX)
-#### Nome da equipe: XXXXXX
-#### Líder: XXXXXX - [XXX_GitHub_User_XXXXX](https://github.com/XXXX)
+## EQUIPE 2 - (https://github.com/ES2-UFPI/2024-1)
+#### Nome da equipe: MyGameBox
+#### Líder: KAUÃ SAMPAIO DE FARIAS - [kauasampa](https://github.com/kauasampa)
 #### Membros:
-* NOME COMPLETO - [GITHUB_USERNAME](https://github.com/GITHUB_USERNAME)
-* NOME COMPLETO - [GITHUB_USERNAME](https://github.com/GITHUB_USERNAME)
-* NOME COMPLETO - [GITHUB_USERNAME](https://github.com/GITHUB_USERNAME)
-* NOME COMPLETO - [GITHUB_USERNAME](https://github.com/GITHUB_USERNAME)
+* KAUÃ SAMPAIO DE FARIAS - [kauasampa](https://github.com/kauasampa)
+* EMILIANO DIAS SARMANHO LIMA - [emiliodl](https://github.com/emiliodl)
+* LUIS HENRIQUE MIRANDA QUEIROZ - [luishmq](https://github.com/luishmq)
+* WLADIMIR GADELHA DOS SANTOS - [Vlaady](https://github.com/Vlaady)
 
 ## EQUIPE 3 - (https://github.com/ES2-UFPI/XXXXXX)
 #### Nome da equipe: XXXXXX
