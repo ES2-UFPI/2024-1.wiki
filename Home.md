@@ -6,14 +6,14 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 
 # Times de Desenvolvimento. 
 
-## EQUIPE 1 - (https://github.com/ES2-UFPI/XXXXXX)
+## EQUIPE 1 - (https://github.com/ES2-UFPI/2024-1)
 #### Nome da equipe: WannaTalk?
-#### Líder: XXXXXX - [XXX_GitHub_User_XXXXX](https://github.com/XXXX)
+#### Líder: Felipe - [isMeFelipe](https://github.com/isMeFelipe)
 #### Membros:
-* LUIS FELIPE DO NASCIMENTO MOURA    - [GITHUB_USERNAME](https://github.com/isMeFelipe)
-* JORDANA BEZERRA FRANÇA             - [GITHUB_USERNAME](https://github.com/jordanabfranca)
-* ENZO LEAL DE ARAGAO                - [GITHUB_USERNAME](https://github.com/enzolda)
-* FRANCISCO JHONNATAS RIBEIRO SANTOS - [GITHUB_USERNAME](https://github.com/JhonnatasRibeiroDev)
+* LUIS FELIPE DO NASCIMENTO MOURA    - [isMeFelipe](https://github.com/isMeFelipe)
+* JORDANA BEZERRA FRANÇA             - [jordanabfranca](https://github.com/jordanabfranca)
+* ENZO LEAL DE ARAGAO                - [enzolda](https://github.com/enzolda)
+* FRANCISCO JHONNATAS RIBEIRO SANTOS - [JhonnatasRibeiroDev](https://github.com/JhonnatasRibeiroDev)
 
 ## EQUIPE 2 - (https://github.com/ES2-UFPI/XXXXXX)
 #### Nome da equipe: XXXXXX
