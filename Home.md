@@ -24,14 +24,14 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 * LUIS HENRIQUE MIRANDA QUEIROZ - [luishmq](https://github.com/luishmq)
 * WLADIMIR GADELHA DOS SANTOS - [Vlaady](https://github.com/Vlaady)
 
-## EQUIPE 3 - (https://github.com/ES2-UFPI/XXXXXX)
-#### Nome da equipe: XXXXXX
-#### Líder: XXXXXX - [XXX_GitHub_User_XXXXX](https://github.com/XXXX)
+## EQUIPE 3 - (https://github.com/ES2-UFPI/2024-1)
+#### Nome da equipe: Sword and Pan
+#### Líder: ERYCK KAWÃ PEREIRA TORRES - [EryckKawa](https://github.com/EryckKawa)
 #### Membros:
-* NOME COMPLETO - [GITHUB_USERNAME](https://github.com/GITHUB_USERNAME)
-* NOME COMPLETO - [GITHUB_USERNAME](https://github.com/GITHUB_USERNAME)
-* NOME COMPLETO - [GITHUB_USERNAME](https://github.com/GITHUB_USERNAME)
-* NOME COMPLETO - [GITHUB_USERNAME](https://github.com/GITHUB_USERNAME)
+* ERYCK KAWÃ PEREIRA TORRES - [EryckKawa](https://github.com/EryckKawa)
+* WESLEY DE SOUSA COUTINHO - [sousaawesley](https://github.com/sousaawesley)
+* CLAUDIO MARCIO DE OLIVEIRA LEAL FILHO - [marcio-leal](https://github.com/marcio-leal)
+* FELIPE HOLANDA AGUIAR DE CARVALHO - [WhityWolf](https://github.com/WhityWolf)
 
 ## EQUIPE 4 - (https://github.com/ES2-UFPI/XXXXXX)
 #### Nome da equipe: XXXXXX
