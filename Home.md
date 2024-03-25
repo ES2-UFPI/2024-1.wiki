@@ -50,3 +50,30 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 * NOME COMPLETO - [GITHUB_USERNAME](https://github.com/GITHUB_USERNAME)
 * NOME COMPLETO - [GITHUB_USERNAME](https://github.com/GITHUB_USERNAME)
 * NOME COMPLETO - [GITHUB_USERNAME](https://github.com/GITHUB_USERNAME)
+
+## EQUIPE 6 - (https://github.com/ES2-UFPI/XXXXXX)
+#### Nome da equipe: XXXXXX
+#### Líder: XXXXXX - [XXX_GitHub_User_XXXXX](https://github.com/XXXX)
+#### Membros:
+* NOME COMPLETO - [GITHUB_USERNAME](https://github.com/GITHUB_USERNAME)
+* NOME COMPLETO - [GITHUB_USERNAME](https://github.com/GITHUB_USERNAME)
+* NOME COMPLETO - [GITHUB_USERNAME](https://github.com/GITHUB_USERNAME)
+* NOME COMPLETO - [GITHUB_USERNAME](https://github.com/GITHUB_USERNAME)
+
+## EQUIPE 7 - (https://github.com/ES2-UFPI/XXXXXX)
+#### Nome da equipe: XXXXXX
+#### Líder: XXXXXX - [XXX_GitHub_User_XXXXX](https://github.com/XXXX)
+#### Membros:
+* NOME COMPLETO - [GITHUB_USERNAME](https://github.com/GITHUB_USERNAME)
+* NOME COMPLETO - [GITHUB_USERNAME](https://github.com/GITHUB_USERNAME)
+* NOME COMPLETO - [GITHUB_USERNAME](https://github.com/GITHUB_USERNAME)
+* NOME COMPLETO - [GITHUB_USERNAME](https://github.com/GITHUB_USERNAME)
+
+## EQUIPE 8 - (https://github.com/ES2-UFPI/XXXXXX)
+#### Nome da equipe: XXXXXX
+#### Líder: XXXXXX - [XXX_GitHub_User_XXXXX](https://github.com/XXXX)
+#### Membros:
+* NOME COMPLETO - [GITHUB_USERNAME](https://github.com/GITHUB_USERNAME)
+* NOME COMPLETO - [GITHUB_USERNAME](https://github.com/GITHUB_USERNAME)
+* NOME COMPLETO - [GITHUB_USERNAME](https://github.com/GITHUB_USERNAME)
+* NOME COMPLETO - [GITHUB_USERNAME](https://github.com/GITHUB_USERNAME)
