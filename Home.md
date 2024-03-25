@@ -39,7 +39,7 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 #### Membros:
 * ENZO BORGES ROCHA LIMA - [EnhoDragneel](https://github.com/EnhoDragneel)
 * LUCAS JESUS SANTOS SILVA - [GITHUB_USERNAME](https://github.com/GITHUB_USERNAME)
-* LUIS HENRIQUE DE OLIVEIRA MENDESNOME COMPLETO - [luishenriqueom](https://github.com/luishenriqueom)
+* LUIS HENRIQUE DE OLIVEIRA MENDES - [luishenriqueom](https://github.com/luishenriqueom)
 * THAYSSA FERNANDA RODRIGUES ALVES - [th4yss4](https://github.com/th4yss4)
 
 ## EQUIPE 5 - (https://github.com/ES2-UFPI/XXXXXX)
