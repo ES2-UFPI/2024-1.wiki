@@ -33,8 +33,8 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 * CLAUDIO MARCIO DE OLIVEIRA LEAL FILHO - [marcio-leal](https://github.com/marcio-leal)
 * FELIPE HOLANDA AGUIAR DE CARVALHO - [WhityWolf](https://github.com/WhityWolf)
 
-## EQUIPE 4 - (https://github.com/ES2-UFPI/XXXXXX)
-#### Nome da equipe: XXXXXX
+## EQUIPE 4 - (https://github.com/ES2-UFPI/2024-1)
+#### Nome da equipe: MinDevs 
 #### Líder: Thayssa - [th4yss4](https://github.com/th4yss4)
 #### Membros:
 * ENZO BORGES ROCHA LIMA - [EnhoDragneel](https://github.com/EnhoDragneel)
