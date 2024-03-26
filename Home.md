@@ -38,7 +38,7 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 #### Líder: Thayssa - [th4yss4](https://github.com/th4yss4)
 #### Membros:
 * ENZO BORGES ROCHA LIMA - [EnhoDragneel](https://github.com/EnhoDragneel)
-* LUCAS JESUS SANTOS SILVA - [GITHUB_USERNAME](https://github.com/GITHUB_USERNAME)
+* LUCAS JESUS SANTOS SILVA - [lucasjssilva](https://github.com/lucasjssilva)
 * LUIS HENRIQUE DE OLIVEIRA MENDES - [luishenriqueom](https://github.com/luishenriqueom)
 * THAYSSA FERNANDA RODRIGUES ALVES - [th4yss4](https://github.com/th4yss4)
 
