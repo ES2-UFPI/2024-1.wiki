@@ -52,14 +52,14 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 * KATHELLEEN VITORIA DA CRUZ ALVES PESSOA - [KathelleenV](https://github.com/KathelleenV)
 * RAFAEL NOGUEIRA LEAL REBELO - [-----](https://github.com/------)
 
-## EQUIPE 6 - (https://github.com/ES2-UFPI/XXXXXX)
-#### Nome da equipe: XXXXXX
-#### Líder: XXXXXX - [XXX_GitHub_User_XXXXX](https://github.com/XXXX)
+## EQUIPE 6 - (https://github.com/ES2-UFPI/2024-1)
+#### Nome da equipe: WayMate
+#### Líder: HEITOR ANDRADE MOURA - [heitor-am](https://github.com/heitor-am)
 #### Membros:
-* NOME COMPLETO - [GITHUB_USERNAME](https://github.com/GITHUB_USERNAME)
-* NOME COMPLETO - [GITHUB_USERNAME](https://github.com/GITHUB_USERNAME)
-* NOME COMPLETO - [GITHUB_USERNAME](https://github.com/GITHUB_USERNAME)
-* NOME COMPLETO - [GITHUB_USERNAME](https://github.com/GITHUB_USERNAME)
+* HEITOR ANDRADE MOURA - [heitor-am](https://github.com/heitor-am)
+* FLAVIO BASILIO DE AQUINO FERREIRA - [flavioaquino](https://github.com/flavioaquino)
+* LUIS FERNANDO BORGES DE LIMA - [fernandoblima1](https://github.com/fernandoblima1)
+* ANTONIO GERALDO REGO JUNIOR - [geraldojr1](https://github.com/geraldojr1)
 
 ## EQUIPE 7 - (https://github.com/ES2-UFPI/XXXXXX)
 #### Nome da equipe: XXXXXX
