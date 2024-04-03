@@ -61,14 +61,14 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 * LUIS FERNANDO BORGES DE LIMA - [fernandoblima1](https://github.com/fernandoblima1)
 * ANTONIO GERALDO REGO JUNIOR - [geraldojr1](https://github.com/geraldojr1)
 
-## EQUIPE 7 - (https://github.com/ES2-UFPI/XXXXXX)
-#### Nome da equipe: XXXXXX
+## EQUIPE 7 - (https://github.com/ES2-UFPI/2024-1)
+#### Nome da equipe: getLove
 #### Líder: XXXXXX - [XXX_GitHub_User_XXXXX](https://github.com/XXXX)
 #### Membros:
-* NOME COMPLETO - [GITHUB_USERNAME](https://github.com/GITHUB_USERNAME)
-* NOME COMPLETO - [GITHUB_USERNAME](https://github.com/GITHUB_USERNAME)
-* NOME COMPLETO - [GITHUB_USERNAME](https://github.com/GITHUB_USERNAME)
-* NOME COMPLETO - [GITHUB_USERNAME](https://github.com/GITHUB_USERNAME)
+* BIANCA BASTOS DE SOUZA - [biancabsouza23](https://github.com/biancabsouza23)
+* JOAO PAULO ROCHA DE OLIVEIRA - [joaopaul0r](https://github.com/joaopaul0r)
+* SAMUEL DA SILVA CRUZ - [samuelslv](https://github.com/samuelslv)
+* THIAGO OLIVEIRA DA SILVA - [ThiagoBenz](https://github.com/ThiagoBenz)
 
 ## EQUIPE 8 - (https://github.com/ES2-UFPI/XXXXXX)
 #### Nome da equipe: XXXXXX
