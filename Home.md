@@ -63,7 +63,7 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 
 ## EQUIPE 7 - (https://github.com/ES2-UFPI/2024-1)
 #### Nome da equipe: getLove
-#### Líder: XXXXXX - [XXX_GitHub_User_XXXXX](https://github.com/XXXX)
+#### Líder: SAMUEL DA SILVA CRUZ - [samuelslv](https://github.com/samuelslv)
 #### Membros:
 * BIANCA BASTOS DE SOUZA - [biancabsouza23](https://github.com/biancabsouza23)
 * JOAO PAULO ROCHA DE OLIVEIRA - [joaopaul0r](https://github.com/joaopaul0r)
