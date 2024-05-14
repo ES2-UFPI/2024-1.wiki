@@ -24,7 +24,7 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 * LUIS HENRIQUE MIRANDA QUEIROZ - [luishmq](https://github.com/luishmq)
 * WLADIMIR GADELHA DOS SANTOS - [Vlaady](https://github.com/Vlaady)
 
-## EQUIPE 3 - (https://github.com/ES2-UFPI/2024-1)
+## EQUIPE 3 - (https://github.com/ES2-UFPI/SwordAndPan)
 #### Nome da equipe: Sword and Pan
 #### Líder: ERYCK KAWÃ PEREIRA TORRES - [EryckKawa](https://github.com/EryckKawa)
 #### Membros:
