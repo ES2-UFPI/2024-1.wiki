@@ -52,7 +52,7 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 * MÁRIO GOMES DOS SANTOS FILHO - [mariogsf](https://github.com/mariogsf)
 * RAFAEL NOGUEIRA LEAL REBELO - [rafaelnlr88](https://github.com/Rafaelnlr88)
 
-## EQUIPE 6 - (https://github.com/ES2-UFPI/2024-1)
+## EQUIPE 6 - (https://github.com/ES2-UFPI/BoraJa)
 #### Nome da equipe: BoraJa!
 #### Líder: HEITOR ANDRADE MOURA - [heitor-am](https://github.com/heitor-am)
 #### Membros:
