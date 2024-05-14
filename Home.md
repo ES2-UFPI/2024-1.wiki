@@ -42,15 +42,15 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 * LUIS HENRIQUE DE OLIVEIRA MENDES - [luishenriqueom](https://github.com/luishenriqueom)
 * THAYSSA FERNANDA RODRIGUES ALVES - [th4yss4](https://github.com/th4yss4)
 
-## EQUIPE 5 - (https://github.com/ES2-UFPI/2024-1)
-#### Nome da equipe: Hello
-#### Líder: KATHELLEEN VITORIA DA CRUZ ALVES PESSOA - [KathelleenV](https://github.com/KathelleenV)
+## EQUIPE 5 - (https://github.com/ES2-UFPI/BookBazar/wiki)
+#### Nome da equipe: Hello Ltda
+#### Líder: LUCAS JOSÉ DE MORAES LOPES - [ljmlopes](https://github.com/ljmlopes)
 #### Membros:
 * GUILHERME DE OLIVEIRA CAVALCANTI - [guicavalcanti01](https://github.com/guicavalcanti01)
+* KATHELLEEN VITÓRIA DA CRUZ ALVES PESSOA - [kathelleenV](https://github.com/KathelleenV)
+* LUCAS JOSÉ DE MORAES LOPES  - [ljmlopes](https://github.com/ljmlopes)
 * MÁRIO GOMES DOS SANTOS FILHO - [mariogsf](https://github.com/mariogsf)
-* LUCAS JOSE DE MORAES LOPES  - [ljmlopes](https://github.com/ljmlopes)
-* KATHELLEEN VITORIA DA CRUZ ALVES PESSOA - [KathelleenV](https://github.com/KathelleenV)
-* RAFAEL NOGUEIRA LEAL REBELO - [-----](https://github.com/------)
+* RAFAEL NOGUEIRA LEAL REBELO - [rafaelnlr88](https://github.com/Rafaelnlr88)
 
 ## EQUIPE 6 - (https://github.com/ES2-UFPI/2024-1)
 #### Nome da equipe: WayMate
