@@ -35,7 +35,7 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 
 ## EQUIPE 4 - (https://github.com/ES2-UFPI/TalentSpotAI)
 #### Nome da equipe: MinDevs 
-#### Líder: Thayssa - [th4yss4](https://github.com/th4yss4)
+#### Líder: Enzo - [EnhoDragneel](https://github.com/EnhoDragneel)
 #### Membros:
 * ENZO BORGES ROCHA LIMA - [EnhoDragneel](https://github.com/EnhoDragneel)
 * LUCAS JESUS SANTOS SILVA - [lucasjssilva](https://github.com/lucasjssilva)
