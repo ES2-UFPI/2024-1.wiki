@@ -53,7 +53,7 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 * RAFAEL NOGUEIRA LEAL REBELO - [rafaelnlr88](https://github.com/Rafaelnlr88)
 
 ## EQUIPE 6 - (https://github.com/ES2-UFPI/2024-1)
-#### Nome da equipe: WayMate
+#### Nome da equipe: BoraJa!
 #### Líder: HEITOR ANDRADE MOURA - [heitor-am](https://github.com/heitor-am)
 #### Membros:
 * HEITOR ANDRADE MOURA - [heitor-am](https://github.com/heitor-am)
