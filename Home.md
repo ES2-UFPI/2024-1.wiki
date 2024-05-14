@@ -6,7 +6,7 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 
 # Times de Desenvolvimento. 
 
-## EQUIPE 1 - (https://github.com/ES2-UFPI/2024-1)
+## EQUIPE 1 - (https://github.com/ES2-UFPI/WannaTalk)
 #### Nome da equipe: WannaTalk?
 #### Líder: Felipe - [isMeFelipe](https://github.com/isMeFelipe)
 #### Membros:
