@@ -61,7 +61,7 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 * LUIS FERNANDO BORGES DE LIMA - [fernandoblima1](https://github.com/fernandoblima1)
 * ANTONIO GERALDO REGO JUNIOR - [geraldojr1](https://github.com/geraldojr1)
 
-## EQUIPE 7 - (https://github.com/ES2-UFPI/2024-1)
+## EQUIPE 7 - (https://github.com/ES2-UFPI/LeLove/wiki)
 #### Nome da equipe: getLove
 #### Líder: SAMUEL DA SILVA CRUZ - [samuelslv](https://github.com/samuelslv)
 #### Membros:
