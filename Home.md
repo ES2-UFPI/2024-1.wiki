@@ -15,7 +15,7 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 * ENZO LEAL DE ARAGAO                - [enzolda](https://github.com/enzolda)
 * FRANCISCO JHONNATAS RIBEIRO SANTOS - [JhonnatasRibeiroDev](https://github.com/JhonnatasRibeiroDev)
 
-## EQUIPE 2 - (https://github.com/ES2-UFPI/2024-1)
+## EQUIPE 2 - (https://github.com/ES2-UFPI/MyGameHub)
 #### Nome da equipe: MyGameHub
 #### Líder: KAUÃ SAMPAIO DE FARIAS - [kauasampa](https://github.com/kauasampa)
 #### Membros:
