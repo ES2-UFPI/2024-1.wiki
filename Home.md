@@ -17,7 +17,7 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 
 ## EQUIPE 2 - (https://github.com/ES2-UFPI/MyGameHub)
 #### Nome da equipe: MyGameHub
-#### Líder: KAUÃ SAMPAIO DE FARIAS - [kauasampa](https://github.com/kauasampa)
+#### Líder: LUIS HENRIQUE MIRANDA QUEIROZ - [luishmq](https://github.com/kauasampa)
 #### Membros:
 * KAUÃ SAMPAIO DE FARIAS - [kauasampa](https://github.com/kauasampa)
 * EMILIANO DIAS SARMANHO LIMA - [emiliodl](https://github.com/emiliodl)
