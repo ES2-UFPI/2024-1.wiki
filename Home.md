@@ -44,7 +44,7 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 
 ## EQUIPE 5 - (https://github.com/ES2-UFPI/BookBazar/wiki)
 #### Nome da equipe: Hello Ltda
-#### Líder: LUCAS JOSÉ DE MORAES LOPES - [ljmlopes](https://github.com/ljmlopes)
+#### Líder: KATHELLEEN VITÓRIA DA CRUZ ALVES PESSOA - [kathelleenV](https://github.com/KathelleenV)
 #### Membros:
 * GUILHERME DE OLIVEIRA CAVALCANTI - [guicavalcanti01](https://github.com/guicavalcanti01)
 * KATHELLEEN VITÓRIA DA CRUZ ALVES PESSOA - [kathelleenV](https://github.com/KathelleenV)
